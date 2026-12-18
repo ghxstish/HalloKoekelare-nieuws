@@ -1,0 +1,68 @@
+{
+  "at": 1797453286724,
+  "items": [
+    {
+      "id": "info-social-2026-12-16-mantelzorgtoelage",
+      "date": "2026-12-16",
+      "kind": "info",
+      "topic": "social",
+      "title": "Mantelzorgtoelage: voorwaarden aangepast aan de regels van de gemeente",
+      "tr": {
+        "en": {
+          "title": "Carer's allowance: conditions updated to match the municipality's rules"
+        },
+        "fr": {
+          "title": "Allocation d’aidant proche : conditions mises à jour selon le règlement communal"
+        },
+        "de": {
+          "title": "Pflegezulage: Voraussetzungen an die Regeln der Gemeinde angepasst"
+        },
+        "id": {
+          "title": "Tunjangan perawat keluarga: syarat diperbarui sesuai aturan kota"
+        }
+      }
+    },
+    {
+      "id": "info-requests-2026-12-16-geboorte",
+      "date": "2026-12-16",
+      "kind": "info",
+      "topic": "requests",
+      "title": "Geboorte: wie de aangifte doet, erkenning en poliovaccinatie bijgewerkt",
+      "tr": {
+        "en": {
+          "title": "Birth: who registers the birth, recognition and polio vaccination updated"
+        },
+        "fr": {
+          "title": "Naissance : qui fait la déclaration, reconnaissance et vaccin polio mis à jour"
+        },
+        "de": {
+          "title": "Geburt: wer die Geburt anzeigt, Anerkennung und Polioimpfung aktualisiert"
+        },
+        "id": {
+          "title": "Kelahiran: siapa yang melapor, pengakuan anak dan vaksin polio diperbarui"
+        }
+      }
+    },
+    {
+      "id": "info-social-2026-12-16-huisvanhetkind",
+      "date": "2026-12-16",
+      "kind": "info",
+      "topic": "social",
+      "title": "Huis van het Kind: openingsuren toegevoegd",
+      "tr": {
+        "en": {
+          "title": "Huis van het Kind: opening hours added"
+        },
+        "fr": {
+          "title": "Huis van het Kind : heures d’ouverture ajoutées"
+        },
+        "de": {
+          "title": "Huis van het Kind: Öffnungszeiten ergänzt"
+        },
+        "id": {
+          "title": "Huis van het Kind: jam buka ditambahkan"
+        }
+      }
+    }
+  ]
+}
