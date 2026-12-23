@@ -1,5 +1,5 @@
 {
-  "at": 1797631933827,
+  "at": 1798035492061,
   "categories": [
     {
       "id": "documents",
@@ -866,7 +866,65 @@
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "id": "bowling-anglo",
+      "name": "Bowling Anglo",
+      "tag": "leisure=bowling",
+      "lat": 51.09195,
+      "lon": 2.97681,
+      "address": "Ringlaan 33, 8680 Koekelare",
+      "phone": "051 62 06 84",
+      "website": "https://www.anglo-koekelare.be/"
+    },
+    {
+      "id": "kbc-verzekeringen",
+      "name": "KBC - V PLUS W Verzekeringen",
+      "tag": "office=insurance",
+      "lat": 51.09235,
+      "lon": 2.97923,
+      "website": "https://www.kbcagent.be/verschingel/where"
+    },
+    {
+      "id": "notariskantoor-vandeurzen",
+      "name": "Notariskantoor Vandeurzen",
+      "tag": "office=notary",
+      "lat": 51.08935,
+      "lon": 2.98037,
+      "address": "Ichtegemstraat 12, 8680 Koekelare",
+      "website": "https://www.notariskantoordv.be/"
+    },
+    {
+      "id": "dk-kinesitherapiepraktijk",
+      "name": "DK Kinesitherapiepraktijk",
+      "tag": "healthcare=physiotherapist",
+      "lat": 51.08608,
+      "lon": 2.94068,
+      "address": "Lekestraat 56, 8680 Koekelare"
+    },
+    {
+      "id": "krachtbal-durf-en-win",
+      "name": "Krachtbal Durf & Win",
+      "tag": "leisure=pitch",
+      "lat": 51.08723,
+      "lon": 2.98173
+    },
+    {
+      "id": "olv-van-de-mokker",
+      "name": "Onze-Lieve-Vrouw van de Mokker",
+      "tag": "amenity=place_of_worship",
+      "lat": 51.09788,
+      "lon": 2.94317
+    },
+    {
+      "id": "motte-oosthofpark",
+      "name": "Motte",
+      "tag": "historic=archaeological_site",
+      "lat": 51.09138,
+      "lon": 2.98387,
+      "website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/208770"
+    }
+  ],
   "pages": {
     "eid": {
       "source": "https://www.koekelare.be/product/27/elektronische-identiteitskaart-eid",
