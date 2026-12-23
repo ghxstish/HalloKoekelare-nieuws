@@ -1,5 +1,5 @@
 {
-  "at": 1798035492061,
+  "at": 1798035706733,
   "categories": [
     {
       "id": "documents",
@@ -876,6 +876,14 @@
       "address": "Ringlaan 33, 8680 Koekelare",
       "phone": "051 62 06 84",
       "website": "https://www.anglo-koekelare.be/"
+    },
+    {
+      "id": "vv-koekelare",
+      "name": "Voetbalclub VV Koekelare",
+      "tag": "club=sport",
+      "lat": 51.08521,
+      "lon": 2.98244,
+      "address": "Belhuttebaan 40C, 8680 Koekelare"
     },
     {
       "id": "kbc-verzekeringen",
